@@ -1,9 +1,9 @@
 Welcome to the jaguar5 wiki!
 
-// Step 1: Use `publishConfig` option in your package.json
-"publishConfig": { "registry": "https://npm.pkg.github.com/" }
-// Step 2: Authenticate
-$ npm login --registry=https://npm.pkg.github.com/
+$ pkg install json : { "registry": "https://npm.pkg.github.com/
 
-// Step 3: Publish
+// Step 3: Publish $ npm publish
+$ npm login --registry=https://npm.pkg.github.com
 $ npm publish
+
+ 
