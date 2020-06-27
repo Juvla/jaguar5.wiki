@@ -1,7 +1,6 @@
 Welcome to the jaguar5 wiki!
 
-$ pkg install json : { "registry": "https://npm.pkg.github.com/
-
+$ pkg install json : { "registry": "https://npm.pkg.github.com/Juvla/jaguar5.git
 // Step 3: Publish $ npm publish
 $ npm login --registry=https://npm.pkg.github.com
 $ npm publish
